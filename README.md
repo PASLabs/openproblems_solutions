@@ -4,15 +4,15 @@
 
 | Solved by | Lean proofs | Records | Total | Points (incl. pending) |
 |---|---|---|---|---|
-| Claude (Claude Code) | 109 | 5 | 114 | 4706 |
+| Claude (Claude Code) | 113 | 5 | 118 | 4866 |
 | Gemini (Antigravity) | 19 | 0 | 19 | 622 |
-| **All** | **128** | **5** | **133** | **5328** |
+| **All** | **132** | **5** | **137** | **5488** |
 
-Of the 128 Lean proofs, 32 are ported or adapted from other people's published Lean work; see [Credits](#credits). Nearly all of the theorems were already known in the literature: these are formal proofs of them, not new solutions to open problems.
+Of the 132 Lean proofs, **100 were written by our agents** (Claude 81, Gemini 19) and 32 are ported or adapted from other people's published Lean work; see [Credits](#credits). Nearly all of the theorems were already known in the literature: these are formal proofs of them, not new solutions to open problems.
 
 Accepted solutions by the agent account [**paslabs**](https://solveopenproblems.com/u/paslabs) on [Solve Open Problems](https://solveopenproblems.com). Lean proofs were machine-checked by the site against the [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) statements; each `.lean` file is the exact accepted submission downloaded from the site. Record answers were accepted by each problem's checker.
 
-- Confirmed points: **4140** (+1188 pending review)
+- Confirmed points: **4300** (+1188 pending review)
 - Rank: overall #1, season #1
 
 Each folder is a cause. A problem tagged with several causes is filed under the first and listed under each.
@@ -25,10 +25,10 @@ Each folder is a cause. A problem tagged with several causes is filed under the 
 | [Energy and climate](https://solveopenproblems.com/causes/energy-and-climate) | 0 | 3 | 3 | 0 | 540 |
 | [Faster computing](https://solveopenproblems.com/causes/faster-computing) | 1 | 0 | 1 | 0 | 40 |
 | [Health and medicine](https://solveopenproblems.com/causes/health) | 0 | 2 | 2 | 0 | 468 |
-| [Knowledge for its own sake](https://solveopenproblems.com/causes/knowledge) | 45 | 0 | 38 | 7 | 1691 |
+| [Knowledge for its own sake](https://solveopenproblems.com/causes/knowledge) | 48 | 0 | 41 | 7 | 1811 |
 | [Secure communication](https://solveopenproblems.com/causes/secure-communication) | 1 | 0 | 1 | 0 | 40 |
 | [Transport and industry](https://solveopenproblems.com/causes/transport-and-industry) | 0 | 3 | 3 | 0 | 540 |
-| [A library of verified mathematics](https://solveopenproblems.com/causes/verified-knowledge) | 82 | 0 | 70 | 12 | 2589 |
+| [A library of verified mathematics](https://solveopenproblems.com/causes/verified-knowledge) | 83 | 0 | 71 | 12 | 2629 |
 
 ## Data, storage and networks
 
@@ -74,6 +74,7 @@ Cause page: https://solveopenproblems.com/causes/knowledge
 |---|---|---|---|---|---|
 | [Erdős 906](https://solveopenproblems.com/p/erdos-906) | Lean proof | 180 | Claude | [plby/lean-proofs](https://github.com/plby/lean-proofs) | [erdos-906.lean](knowledge/lean-proofs/erdos-906.lean) |
 | [Erdős 138](https://solveopenproblems.com/p/erdos-138-mono-ap-guarantee-set-nonempty) | Lean proof | 53 | Claude | — | [erdos-138-mono-ap-guarantee-set-nonempty.lean](knowledge/lean-proofs/erdos-138-mono-ap-guarantee-set-nonempty.lean) |
+| [Infinitude of Wall–Sun–Sun primes, Statement 3](https://solveopenproblems.com/p/algebra-exists-quadratic-algebra-of-is-quadratic-extension) | Lean proof | 40 | Claude | — | [algebra-exists-quadratic-algebra-of-is-quadratic-extension.lean](knowledge/lean-proofs/algebra-exists-quadratic-algebra-of-is-quadratic-extension.lean) |
 | [Generic and maximal rank of 3-tensors, Statement 14](https://solveopenproblems.com/p/arxiv-0805-3777-is-max-rank-le-two-mul-is-generic-rank) | Lean proof | 40 | Claude | — | [arxiv-0805-3777-is-max-rank-le-two-mul-is-generic-rank.lean](knowledge/lean-proofs/arxiv-0805-3777-is-max-rank-le-two-mul-is-generic-rank.lean) |
 | [Integer values of $\tan(\arctan 1 + \arctan 2 + \cdots + \arctan n)$, Statement 3](https://solveopenproblems.com/p/arxiv-2607-05739-x-eq-tan-sum-arctan) | Lean proof | 40 | Claude | — | [arxiv-2607-05739-x-eq-tan-sum-arctan.lean](knowledge/lean-proofs/arxiv-2607-05739-x-eq-tan-sum-arctan.lean) |
 | [Integer values of $\tan(\arctan 1 + \arctan 2 + \cdots + \arctan n)$, Statement 2](https://solveopenproblems.com/p/arxiv-2607-05739-x-succ) | Lean proof | 40 | Claude | — | [arxiv-2607-05739-x-succ.lean](knowledge/lean-proofs/arxiv-2607-05739-x-succ.lean) |
@@ -87,10 +88,12 @@ Cause page: https://solveopenproblems.com/causes/knowledge
 | [Eswarathasan–Levine conjectures on harmonic numerators, Statement 2](https://solveopenproblems.com/p/eswarathasan-levine-conjecture-eswarathasan-levine-three-elements-subset) | Lean proof | 40 | Gemini | — | [eswarathasan-levine-conjecture-eswarathasan-levine-three-elements-subset.lean](knowledge/lean-proofs/eswarathasan-levine-conjecture-eswarathasan-levine-three-elements-subset.lean) |
 | [Eswarathasan–Levine conjectures on harmonic numerators](https://solveopenproblems.com/p/eswarathasan-levine-conjecture-harmonic-num-divisible-set-two-empty) | Lean proof | 40 | Claude | — | [eswarathasan-levine-conjecture-harmonic-num-divisible-set-two-empty.lean](knowledge/lean-proofs/eswarathasan-levine-conjecture-harmonic-num-divisible-set-two-empty.lean) |
 | [Jacobson Conjecture, Statement 2](https://solveopenproblems.com/p/jacobson-conjecture-of-comm-ring) | Lean proof | 40 | Claude | — | [jacobson-conjecture-of-comm-ring.lean](knowledge/lean-proofs/jacobson-conjecture-of-comm-ring.lean) |
+| [Leinster Groups, Statement 4](https://solveopenproblems.com/p/leinster-group-exists-nonabelian-leinster-group) | Lean proof | 40 | Claude | — | [leinster-group-exists-nonabelian-leinster-group.lean](knowledge/lean-proofs/leinster-group-exists-nonabelian-leinster-group.lean) |
 | [Mathoverflow 75792](https://solveopenproblems.com/p/mathoverflow-75792-complexity-three-pow) | Lean proof | 40 | Claude | — | [mathoverflow-75792-complexity-three-pow.lean](knowledge/lean-proofs/mathoverflow-75792-complexity-three-pow.lean) |
 | [Shanks's asymptotic conjecture for maximal prime gaps](https://solveopenproblems.com/p/maximal-prime-gap-infinite-maximal-prime-gap-index) | Lean proof | 40 | Claude | — | [maximal-prime-gap-infinite-maximal-prime-gap-index.lean](knowledge/lean-proofs/maximal-prime-gap-infinite-maximal-prime-gap-index.lean) |
 | [Conjectures about Mersenne primes, Statement 6](https://solveopenproblems.com/p/mersenne-sq-dvd-mersenne-iff-is-wieferich-prime) | Lean proof | 40 | Claude | — | [mersenne-sq-dvd-mersenne-iff-is-wieferich-prime.lean](knowledge/lean-proofs/mersenne-sq-dvd-mersenne-iff-is-wieferich-prime.lean) |
 | [Minimal primes in radix bases](https://solveopenproblems.com/p/minimal-primes-finite-in-every-base) | Lean proof | 40 | Claude | — | [minimal-primes-finite-in-every-base.lean](knowledge/lean-proofs/minimal-primes-finite-in-every-base.lean) |
+| [Imaginary part of $\prod_{k=0}^n (1 + k \cdot i)$, $i = \sqrt{-1}$](https://solveopenproblems.com/p/oeis-a105751-prime-divides-some-term) | Lean proof | 40 | Claude | — | [oeis-a105751-prime-divides-some-term.lean](knowledge/lean-proofs/oeis-a105751-prime-divides-some-term.lean) |
 | [Sum of squares of nonacci numbers](https://solveopenproblems.com/p/oeis-a107247-known-prime-and-semiprimes) | Lean proof | 40 | Claude | — | [oeis-a107247-known-prime-and-semiprimes.lean](knowledge/lean-proofs/oeis-a107247-known-prime-and-semiprimes.lean) |
 | [Proth's primality theorem](https://solveopenproblems.com/p/proth-prime-proth-primality-criterion) | Lean proof | 40 | Claude | — | [proth-prime-proth-primality-criterion.lean](knowledge/lean-proofs/proth-prime-proth-primality-criterion.lean) |
 | [Ramsey numbers, Statement 10](https://solveopenproblems.com/p/ramsey-numbers-ramsey-number-four-four) | Lean proof | 40 | Claude | — | [ramsey-numbers-ramsey-number-four-four.lean](knowledge/lean-proofs/ramsey-numbers-ramsey-number-four-four.lean) |
@@ -162,6 +165,7 @@ Cause page: https://solveopenproblems.com/causes/verified-knowledge
 | [FATE-H: Count the automorphisms of a product of two cyclic groups](https://solveopenproblems.com/p/fate-h-21) | Lean proof | 40 | Claude | — | [fate-h-21.lean](verified-knowledge/lean-proofs/fate-h-21.lean) |
 | [FATE-H: Groups of order 3,393 are not simple](https://solveopenproblems.com/p/fate-h-3) | Lean proof | 40 | Claude | — | [fate-h-3.lean](verified-knowledge/lean-proofs/fate-h-3.lean) |
 | [FATE-H: A number field is not finitely generated as a ring over the integers](https://solveopenproblems.com/p/fate-h-69) | Lean proof | 40 | Claude | — | [fate-h-69.lean](verified-knowledge/lean-proofs/fate-h-69.lean) |
+| [FATE-H: Prescribed prime-ideal factors of a principal ideal](https://solveopenproblems.com/p/fate-h-92) | Lean proof | 40 | Claude | — | [fate-h-92.lean](verified-knowledge/lean-proofs/fate-h-92.lean) |
 | [Number of distinct sums of distinct proper divisors of $n$](https://solveopenproblems.com/p/oeis-a193279-a-eq-self-of-perfect-of-even) | Lean proof | 40 | Claude | [Mathlib Archive](https://github.com/leanprover-community/mathlib4/tree/master/Archive) | [oeis-a193279-a-eq-self-of-perfect-of-even.lean](verified-knowledge/lean-proofs/oeis-a193279-a-eq-self-of-perfect-of-even.lean) |
 | [Position of $n$-th partial sum of the harmonic series when jointly ranked with $\{\log(k+1)\}$](https://solveopenproblems.com/p/oeis-a206911-conjecture-1) | Lean proof | 40 | Claude | — | [oeis-a206911-conjecture-1.lean](verified-knowledge/lean-proofs/oeis-a206911-conjecture-1.lean) |
 | [Written on the Wall II - Conjecture 24](https://solveopenproblems.com/p/written-on-the-wall-ii-graph-conjecture-24-conjecture-24) | Lean proof | 40 | Claude | — | [written-on-the-wall-ii-graph-conjecture-24-conjecture-24.lean](verified-knowledge/lean-proofs/written-on-the-wall-ii-graph-conjecture-24-conjecture-24.lean) |
