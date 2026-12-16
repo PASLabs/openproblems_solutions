@@ -1,3 +1,10 @@
+/-
+Adapted from Shashi456/erdos-formalizations, P283/Proof_flat.lean
+https://github.com/Shashi456/erdos-formalizations/blob/main/Erdos/P283/Proof_flat.lean
+Original work: formalised by Pawan Sasanka Ammanamanchi with Opus 4.7 and GPT-5.5 Pro; proof by GPT-5.5 Pro, Liam Price and Kevin Barreto; also distributed in plby/lean-proofs.
+Licensed under the Apache License, Version 2.0; see the LICENSE file in this repository.
+Modified by PASLabs (2026): adapted to the Solve Open Problems statement and namespace.
+-/
 import FormalConjectures.ErdosProblems.«351»
 namespace Submission
 open Polynomial

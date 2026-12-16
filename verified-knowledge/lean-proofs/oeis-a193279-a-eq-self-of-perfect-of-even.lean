@@ -1,3 +1,10 @@
+/-
+Adapted from Mathlib Archive, PerfectNumbers.lean
+https://github.com/leanprover-community/mathlib4/blob/master/Archive/Wiedijk100Theorems/PerfectNumbers.lean
+Original work: Aaron Anderson.
+Licensed under the Apache License, Version 2.0; see the LICENSE file in this repository.
+Modified by PASLabs (2026): adapted to the Solve Open Problems statement and namespace.
+-/
 import FormalConjectures.OEIS.«193279»
 namespace Submission
 open ArithmeticFunction Finset

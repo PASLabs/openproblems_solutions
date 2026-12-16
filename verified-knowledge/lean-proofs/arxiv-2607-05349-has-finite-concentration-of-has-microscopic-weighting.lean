@@ -1,3 +1,10 @@
+/-
+Adapted from KitaKen1/microscopic-weighting-counterexample
+https://github.com/KitaKen1/microscopic-weighting-counterexample
+Original work: K. Kitamura.
+Licensed under the Apache License, Version 2.0; see the LICENSE file in this repository.
+Modified by PASLabs (2026): adapted to the Solve Open Problems statement and namespace.
+-/
 import FormalConjectures.Arxiv.«2607.05349».MicroscopicWeighting
 
 namespace Submission

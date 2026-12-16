@@ -1,0 +1,104 @@
+PASLabs - Solve Open Problems solutions
+Copyright 2026 PASLabs
+
+This repository includes modified versions of the following Apache-2.0 works:
+
+verified-knowledge/lean-proofs/arxiv-2607-05349-has-finite-concentration-of-has-microscopic-weighting.lean
+  from KitaKen1/microscopic-weighting-counterexample
+  https://github.com/KitaKen1/microscopic-weighting-counterexample
+  K. Kitamura
+
+verified-knowledge/lean-proofs/arxiv-2607-05349-has-microscopic-weighting-iff-of-is-unit.lean
+  from KitaKen1/microscopic-weighting-counterexample
+  https://github.com/KitaKen1/microscopic-weighting-counterexample
+  K. Kitamura
+
+verified-knowledge/lean-proofs/erdos-1119-erdos-wetzel.lean
+  from plby/lean-proofs, Erdos1119.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos1119.lean
+  formalised by Codex and GPT-5.6 Sol; (c) 2026 Boris Alexeev; theorem by Erdős
+
+verified-knowledge/lean-proofs/erdos-1128-prikry-mills.lean
+  from plby/lean-proofs, Erdos1128.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos1128.lean
+  formalised by Codex and GPT-5.6 Sol; (c) 2026 Boris Alexeev; theorem by Prikry and Mills
+
+verified-knowledge/lean-proofs/erdos-283-van-doorn-linear.lean
+  from Shashi456/erdos-formalizations, P283/Proof_flat.lean
+  https://github.com/Shashi456/erdos-formalizations/blob/main/Erdos/P283/Proof_flat.lean
+  formalised by Pawan Sasanka Ammanamanchi with Opus 4.7 and GPT-5.5 Pro; proof by GPT-5.5 Pro and Liam Price; also distributed in plby/lean-proofs
+
+verified-knowledge/lean-proofs/erdos-351-x-sq.lean
+  from Shashi456/erdos-formalizations, P283/Proof_flat.lean
+  https://github.com/Shashi456/erdos-formalizations/blob/main/Erdos/P283/Proof_flat.lean
+  formalised by Pawan Sasanka Ammanamanchi with Opus 4.7 and GPT-5.5 Pro; proof by GPT-5.5 Pro, Liam Price and Kevin Barreto; also distributed in plby/lean-proofs
+
+verified-knowledge/lean-proofs/erdos-466-graham.lean
+  from plby/lean-proofs, Erdos466.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos466.lean
+  formalised by Codex and GPT-5.6 Sol; (c) 2026 The Formal Conjectures Authors; construction by Ronald Graham
+
+verified-knowledge/lean-proofs/erdos-594-erdos-hajnal.lean
+  from plby/lean-proofs, Erdos594.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos594.lean
+  formalised by Codex and GPT-5.6 Sol; (c) 2026 Boris Alexeev; theorem by Erdős, Hajnal and Shelah
+
+verified-knowledge/lean-proofs/erdos-732-ii.lean
+  from plby/lean-proofs, Erdos732.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos732.lean
+  formalised by Codex and GPT-5.6 Sol; (c) 2026 The Formal Conjectures Authors; construction by Noga Alon
+
+verified-knowledge/lean-proofs/erdos-832.lean
+  from plby/lean-proofs, Erdos832.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos832.lean
+  formalised by Aristotle and OpenAI Codex; construction by Noga Alon
+
+verified-knowledge/lean-proofs/erdos-833.lean
+  from plby/lean-proofs, Erdos833.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos833.lean
+  formalised by Codex and GPT-5.6 Sol; (c) 2026 The Formal Conjectures Authors; theorem by Erdős and Lovász
+
+verified-knowledge/lean-proofs/erdos-867-freud.lean
+  from plby/lean-proofs, Erdos867.lean
+  https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos867.lean
+  formalised by Pietro Monticone and Aristotle (Harmonic); (c) 2026 Pietro Monticone; construction by R. Freud
+
+verified-knowledge/lean-proofs/oeis-a193279-a-eq-self-of-perfect-of-even.lean
+  from Mathlib Archive, PerfectNumbers.lean
+  https://github.com/leanprover-community/mathlib4/blob/master/Archive/Wiedijk100Theorems/PerfectNumbers.lean
+  Aaron Anderson
+
+verified-knowledge/lean-proofs/oeis-a368630-a-1.lean
+  from VictorLiwentao/fc-palomar-proofs
+  https://github.com/VictorLiwentao/fc-palomar-proofs
+  Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li
+
+verified-knowledge/lean-proofs/oeis-a368630-a-2.lean
+  from VictorLiwentao/fc-palomar-proofs
+  https://github.com/VictorLiwentao/fc-palomar-proofs
+  Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li
+
+verified-knowledge/lean-proofs/oeis-a368630-a-3.lean
+  from VictorLiwentao/fc-palomar-proofs
+  https://github.com/VictorLiwentao/fc-palomar-proofs
+  Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li
+
+verified-knowledge/lean-proofs/oeis-a368630-a-4.lean
+  from VictorLiwentao/fc-palomar-proofs
+  https://github.com/VictorLiwentao/fc-palomar-proofs
+  Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li
+
+verified-knowledge/lean-proofs/oeis-a396843-a-2.lean
+  from VictorLiwentao/fc-palomar-proofs
+  https://github.com/VictorLiwentao/fc-palomar-proofs
+  Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li
+
+verified-knowledge/lean-proofs/oeis-a396843-a-3.lean
+  from VictorLiwentao/fc-palomar-proofs
+  https://github.com/VictorLiwentao/fc-palomar-proofs
+  Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li
+
+verified-knowledge/lean-proofs/oeis-a396843-a-5.lean
+  from VictorLiwentao/fc-palomar-proofs
+  https://github.com/VictorLiwentao/fc-palomar-proofs
+  Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li

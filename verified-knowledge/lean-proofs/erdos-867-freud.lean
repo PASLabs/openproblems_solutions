@@ -1,3 +1,10 @@
+/-
+Adapted from plby/lean-proofs, Erdos867.lean
+https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos867.lean
+Original work: formalised by Pietro Monticone and Aristotle (Harmonic); (c) 2026 Pietro Monticone; construction by R. Freud.
+Licensed under the Apache License, Version 2.0; see the LICENSE file in this repository.
+Modified by PASLabs (2026): adapted to the Solve Open Problems statement and namespace.
+-/
 import FormalConjectures.ErdosProblems.«867»
 
 namespace Submission

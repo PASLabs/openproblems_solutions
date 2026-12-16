@@ -1,3 +1,10 @@
+/-
+Adapted from VictorLiwentao/fc-palomar-proofs
+https://github.com/VictorLiwentao/fc-palomar-proofs
+Original work: Wentao Li; (c) 2026 The Formal Conjectures Authors and Wentao Li.
+Licensed under the Apache License, Version 2.0; see the LICENSE file in this repository.
+Modified by PASLabs (2026): adapted to the Solve Open Problems statement and namespace.
+-/
 import FormalConjectures.OEIS.«368630»
 namespace Submission
 /-

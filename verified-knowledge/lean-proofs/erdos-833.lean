@@ -1,3 +1,10 @@
+/-
+Adapted from plby/lean-proofs, Erdos833.lean
+https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos833.lean
+Original work: formalised by Codex and GPT-5.6 Sol; (c) 2026 The Formal Conjectures Authors; theorem by Erdős and Lovász.
+Licensed under the Apache License, Version 2.0; see the LICENSE file in this repository.
+Modified by PASLabs (2026): adapted to the Solve Open Problems statement and namespace.
+-/
 import FormalConjectures.ErdosProblems.«833»
 
 namespace Submission

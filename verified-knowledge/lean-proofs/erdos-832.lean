@@ -1,3 +1,10 @@
+/-
+Adapted from plby/lean-proofs, Erdos832.lean
+https://github.com/plby/lean-proofs/blob/main/src/latest/ErdosProblems/Erdos832.lean
+Original work: formalised by Aristotle and OpenAI Codex; construction by Noga Alon.
+Licensed under the Apache License, Version 2.0; see the LICENSE file in this repository.
+Modified by PASLabs (2026): adapted to the Solve Open Problems statement and namespace.
+-/
 import FormalConjectures.ErdosProblems.«832»
 import Mathlib.Data.Finset.Powerset
 import Mathlib.Data.Fintype.Card
